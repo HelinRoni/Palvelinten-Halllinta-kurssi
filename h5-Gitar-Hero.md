@@ -5,7 +5,14 @@ Artikkeli "Pro git - what is git":
 linkki:https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 - Git tallentaa projektin eri versioita, jotta vanhoihin versioihin voidaan halutessaan palata
 - Git toimii myös ilman internettiä
-- Git on verisonhallintajärjestelmä, jolla voi seurata tiedostoihin tehtyjä muutoksia 
+- Git on verisonhallintajärjestelmä, jolla voi seurata tiedostoihin tehtyjä muutoksia
+
+Peruskomennot:  
+`git add --all`  (Lisää kaikki muutokset tallennettevaksi)
+`git commit`  ( Tallentaa muutokset paikalliseen varastoon)  
+`git pull` ( Hakee ja yhdistää palvelimen muutokset omalle koneelle)  
+`git push` ( Lähettää omat commitit palvelimelle)  
+
 
 ## a) Online  
 Tehtävää alottaessa luon uuden repositoryn githubiin nimeltä "RonihelinSunshine". Tälle repositorylle luon README tiedoston ja valitsen GNU public license 3.0. 
@@ -68,6 +75,13 @@ Sitten tein ensimmäisen commitin komennolla:
 <img width="917" height="155" alt="image" src="https://github.com/user-attachments/assets/a6778156-d2c0-4ee6-9a2d-513b6504d0e3" />    
 Allaolevasta kuvasta näkyy, että päivitetty ansible kirja on päivitetty gittiin.
 <img width="745" height="82" alt="image" src="https://github.com/user-attachments/assets/9bffb60f-e011-4c22-b240-64f33e34c927" />
+
+# Lähteet:  
+https://git-scm.com/book/en/v2  
+Kappale:  
+https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F  
+Ongelmanratkaisuun:   
+https://chatgpt.com/
 
 
 
